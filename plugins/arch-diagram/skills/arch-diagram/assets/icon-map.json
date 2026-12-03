@@ -1,0 +1,2267 @@
+{
+ "$comment": "Defaults by resource type. role: node = draw it; fold = attach to the node it configures (listed in its details); group = draw as a container; hide = skip. layer is the default technical layer; override per node when the code says otherwise.",
+ "terraform": {
+  "aws_lambda_function": {
+   "icon": "aws/AWSLambda",
+   "layer": "api",
+   "label": "Lambda function",
+   "role": "node"
+  },
+  "aws_lambda_function_url": {
+   "role": "fold"
+  },
+  "aws_lambda_permission": {
+   "role": "fold"
+  },
+  "aws_lambda_event_source_mapping": {
+   "role": "fold"
+  },
+  "aws_lambda_function_event_invoke_config": {
+   "role": "fold"
+  },
+  "aws_lambda_alias": {
+   "role": "fold"
+  },
+  "aws_lambda_layer_version": {
+   "role": "fold"
+  },
+  "aws_ecs_service": {
+   "icon": "aws/AmazonElasticContainerService",
+   "layer": "api",
+   "label": "ECS service",
+   "role": "node"
+  },
+  "aws_ecs_cluster": {
+   "icon": "aws/AmazonElasticContainerService",
+   "layer": "api",
+   "label": "ECS cluster",
+   "role": "node"
+  },
+  "aws_ecs_task_definition": {
+   "role": "fold"
+  },
+  "aws_eks_cluster": {
+   "icon": "aws/AmazonElasticKubernetesService",
+   "layer": "api",
+   "label": "EKS cluster",
+   "role": "node"
+  },
+  "aws_eks_node_group": {
+   "role": "fold"
+  },
+  "aws_instance": {
+   "icon": "aws/AmazonEC2",
+   "layer": "api",
+   "label": "EC2 instance",
+   "role": "node"
+  },
+  "aws_autoscaling_group": {
+   "icon": "aws/AmazonEC2AutoScaling",
+   "layer": "api",
+   "label": "Auto Scaling group",
+   "role": "node"
+  },
+  "aws_launch_template": {
+   "role": "fold"
+  },
+  "aws_apprunner_service": {
+   "icon": "aws/AWSAppRunner",
+   "layer": "api",
+   "label": "App Runner service",
+   "role": "node"
+  },
+  "aws_elastic_beanstalk_environment": {
+   "icon": "aws/AWSElasticBeanstalk",
+   "layer": "api",
+   "role": "node"
+  },
+  "aws_batch_job_definition": {
+   "icon": "aws/AWSBatch",
+   "layer": "async",
+   "label": "Batch job",
+   "role": "node"
+  },
+  "aws_sfn_state_machine": {
+   "icon": "aws/AWSStepFunctions",
+   "layer": "async",
+   "label": "Step Functions",
+   "role": "node"
+  },
+  "aws_ecr_repository": {
+   "icon": "aws/AmazonElasticContainerRegistry",
+   "layer": "delivery",
+   "label": "ECR repository",
+   "role": "node"
+  },
+  "aws_cloudfront_distribution": {
+   "icon": "aws/AmazonCloudFront",
+   "layer": "edge",
+   "label": "CloudFront",
+   "role": "node"
+  },
+  "aws_cloudfront_function": {
+   "role": "fold"
+  },
+  "aws_cloudfront_origin_access_identity": {
+   "role": "fold"
+  },
+  "aws_cloudfront_origin_access_control": {
+   "role": "fold"
+  },
+  "aws_cloudfront_cache_policy": {
+   "role": "fold"
+  },
+  "aws_cloudfront_response_headers_policy": {
+   "role": "fold"
+  },
+  "aws_route53_zone": {
+   "icon": "aws/AmazonRoute53",
+   "layer": "edge",
+   "label": "Route 53",
+   "role": "node"
+  },
+  "aws_route53_record": {
+   "role": "fold"
+  },
+  "aws_acm_certificate": {
+   "role": "fold"
+  },
+  "aws_acm_certificate_validation": {
+   "role": "fold"
+  },
+  "aws_wafv2_web_acl": {
+   "icon": "aws/AWSWAF",
+   "layer": "edge",
+   "label": "WAF",
+   "role": "node"
+  },
+  "aws_wafv2_web_acl_association": {
+   "role": "fold"
+  },
+  "aws_lb": {
+   "icon": "aws/ElasticLoadBalancing",
+   "layer": "edge",
+   "label": "Load balancer",
+   "role": "node"
+  },
+  "aws_alb": {
+   "icon": "aws/ElasticLoadBalancing",
+   "layer": "edge",
+   "label": "Load balancer",
+   "role": "node"
+  },
+  "aws_lb_listener": {
+   "role": "fold"
+  },
+  "aws_lb_target_group": {
+   "role": "fold"
+  },
+  "aws_lb_listener_rule": {
+   "role": "fold"
+  },
+  "aws_api_gateway_rest_api": {
+   "icon": "aws/AmazonAPIGateway",
+   "layer": "edge",
+   "label": "API Gateway",
+   "role": "node"
+  },
+  "aws_apigatewayv2_api": {
+   "icon": "aws/AmazonAPIGateway",
+   "layer": "edge",
+   "label": "API Gateway",
+   "role": "node"
+  },
+  "aws_api_gateway_resource": {
+   "role": "fold"
+  },
+  "aws_api_gateway_method": {
+   "role": "fold"
+  },
+  "aws_api_gateway_integration": {
+   "role": "fold"
+  },
+  "aws_api_gateway_deployment": {
+   "role": "fold"
+  },
+  "aws_api_gateway_stage": {
+   "role": "fold"
+  },
+  "aws_apigatewayv2_route": {
+   "role": "fold"
+  },
+  "aws_apigatewayv2_integration": {
+   "role": "fold"
+  },
+  "aws_apigatewayv2_stage": {
+   "role": "fold"
+  },
+  "aws_appsync_graphql_api": {
+   "icon": "aws/AWSAppSync",
+   "layer": "edge",
+   "label": "AppSync",
+   "role": "node"
+  },
+  "aws_globalaccelerator_accelerator": {
+   "icon": "aws/AWSGlobalAccelerator",
+   "layer": "edge",
+   "role": "node"
+  },
+  "aws_amplify_app": {
+   "icon": "aws/AWSAmplify",
+   "layer": "client",
+   "label": "Amplify app",
+   "role": "node"
+  },
+  "aws_sqs_queue": {
+   "icon": "aws/AmazonSimpleQueueService",
+   "layer": "messaging",
+   "label": "SQS queue",
+   "role": "node"
+  },
+  "aws_sqs_queue_policy": {
+   "role": "fold"
+  },
+  "aws_sns_topic": {
+   "icon": "aws/AmazonSimpleNotificationService",
+   "layer": "messaging",
+   "label": "SNS topic",
+   "role": "node"
+  },
+  "aws_sns_topic_policy": {
+   "role": "fold"
+  },
+  "aws_sns_topic_subscription": {
+   "role": "fold"
+  },
+  "aws_cloudwatch_event_bus": {
+   "icon": "aws/AmazonEventBridge",
+   "layer": "messaging",
+   "label": "EventBridge bus",
+   "role": "node"
+  },
+  "aws_cloudwatch_event_rule": {
+   "role": "fold"
+  },
+  "aws_cloudwatch_event_target": {
+   "role": "fold"
+  },
+  "aws_cloudwatch_event_archive": {
+   "role": "fold"
+  },
+  "aws_scheduler_schedule": {
+   "icon": "aws/AmazonEventBridge",
+   "layer": "async",
+   "label": "EventBridge schedule",
+   "role": "node"
+  },
+  "aws_pipes_pipe": {
+   "icon": "aws/AmazonEventBridge",
+   "layer": "messaging",
+   "label": "EventBridge pipe",
+   "role": "node"
+  },
+  "aws_kinesis_stream": {
+   "icon": "aws/AmazonKinesisDataStreams",
+   "layer": "messaging",
+   "label": "Kinesis stream",
+   "role": "node"
+  },
+  "aws_kinesis_firehose_delivery_stream": {
+   "icon": "aws/AmazonDataFirehose",
+   "layer": "analytics",
+   "label": "Firehose",
+   "role": "node"
+  },
+  "aws_msk_cluster": {
+   "icon": "aws/AmazonManagedStreamingforApacheKafka",
+   "layer": "messaging",
+   "label": "MSK",
+   "role": "node"
+  },
+  "aws_mq_broker": {
+   "icon": "aws/AmazonMQ",
+   "layer": "messaging",
+   "label": "Amazon MQ",
+   "role": "node"
+  },
+  "aws_s3_bucket": {
+   "icon": "aws/AmazonSimpleStorageService",
+   "layer": "data",
+   "label": "S3 bucket",
+   "role": "node"
+  },
+  "aws_s3_bucket_policy": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_public_access_block": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_server_side_encryption_configuration": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_versioning": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_cors_configuration": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_website_configuration": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_lifecycle_configuration": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_notification": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_ownership_controls": {
+   "role": "fold"
+  },
+  "aws_s3_bucket_acl": {
+   "role": "fold"
+  },
+  "aws_s3_object": {
+   "role": "fold"
+  },
+  "aws_dynamodb_table": {
+   "icon": "aws/AmazonDynamoDB",
+   "layer": "data",
+   "label": "DynamoDB table",
+   "role": "node"
+  },
+  "aws_db_instance": {
+   "icon": "aws/AmazonRDS",
+   "layer": "data",
+   "label": "RDS",
+   "role": "node"
+  },
+  "aws_rds_cluster": {
+   "icon": "aws/AmazonAurora",
+   "layer": "data",
+   "label": "Aurora",
+   "role": "node"
+  },
+  "aws_db_subnet_group": {
+   "role": "fold"
+  },
+  "aws_db_parameter_group": {
+   "role": "fold"
+  },
+  "aws_rds_cluster_instance": {
+   "role": "fold"
+  },
+  "aws_elasticache_cluster": {
+   "icon": "aws/AmazonElastiCache",
+   "layer": "data",
+   "label": "ElastiCache",
+   "role": "node"
+  },
+  "aws_elasticache_replication_group": {
+   "icon": "aws/AmazonElastiCache",
+   "layer": "data",
+   "label": "ElastiCache",
+   "role": "node"
+  },
+  "aws_memorydb_cluster": {
+   "icon": "aws/AmazonMemoryDB",
+   "layer": "data",
+   "role": "node"
+  },
+  "aws_opensearch_domain": {
+   "icon": "aws/AmazonOpenSearchService",
+   "layer": "data",
+   "label": "OpenSearch",
+   "role": "node"
+  },
+  "aws_elasticsearch_domain": {
+   "icon": "aws/AmazonOpenSearchService",
+   "layer": "data",
+   "label": "OpenSearch",
+   "role": "node"
+  },
+  "aws_neptune_cluster": {
+   "icon": "aws/AmazonNeptune",
+   "layer": "data",
+   "label": "Neptune",
+   "role": "node"
+  },
+  "aws_docdb_cluster": {
+   "icon": "aws/AmazonDocumentDB",
+   "layer": "data",
+   "label": "DocumentDB",
+   "role": "node"
+  },
+  "aws_efs_file_system": {
+   "icon": "aws/AmazonEFS",
+   "layer": "data",
+   "label": "EFS",
+   "role": "node"
+  },
+  "aws_timestreamwrite_database": {
+   "icon": "aws/AmazonTimestream",
+   "layer": "data",
+   "role": "node"
+  },
+  "aws_redshift_cluster": {
+   "icon": "aws/AmazonRedshift",
+   "layer": "analytics",
+   "label": "Redshift",
+   "role": "node"
+  },
+  "aws_redshiftserverless_workgroup": {
+   "icon": "aws/AmazonRedshift",
+   "layer": "analytics",
+   "label": "Redshift",
+   "role": "node"
+  },
+  "aws_athena_workgroup": {
+   "icon": "aws/AmazonAthena",
+   "layer": "analytics",
+   "label": "Athena",
+   "role": "node"
+  },
+  "aws_glue_job": {
+   "icon": "aws/AWSGlue",
+   "layer": "analytics",
+   "label": "Glue job",
+   "role": "node"
+  },
+  "aws_glue_catalog_database": {
+   "icon": "aws/AWSGlue",
+   "layer": "analytics",
+   "label": "Glue catalog",
+   "role": "node"
+  },
+  "aws_glue_crawler": {
+   "role": "fold"
+  },
+  "aws_emr_cluster": {
+   "icon": "aws/AmazonEMR",
+   "layer": "analytics",
+   "label": "EMR",
+   "role": "node"
+  },
+  "aws_quicksight_data_source": {
+   "icon": "aws/AmazonQuickSuite",
+   "layer": "analytics",
+   "label": "QuickSight",
+   "role": "node"
+  },
+  "aws_lakeformation_resource": {
+   "icon": "aws/AWSLakeFormation",
+   "layer": "analytics",
+   "role": "node"
+  },
+  "aws_bedrock_custom_model": {
+   "icon": "aws/AmazonBedrock",
+   "layer": "ai",
+   "label": "Bedrock",
+   "role": "node"
+  },
+  "aws_bedrockagent_agent": {
+   "icon": "aws/AmazonBedrockAgentCore",
+   "layer": "ai",
+   "label": "Bedrock agent",
+   "role": "node"
+  },
+  "aws_bedrockagent_knowledge_base": {
+   "icon": "aws/AmazonBedrock",
+   "layer": "ai",
+   "label": "Bedrock knowledge base",
+   "role": "node"
+  },
+  "aws_sagemaker_endpoint": {
+   "icon": "aws/AmazonSageMakerAI",
+   "layer": "ai",
+   "label": "SageMaker endpoint",
+   "role": "node"
+  },
+  "aws_cognito_user_pool": {
+   "icon": "aws/AmazonCognito",
+   "layer": "identity",
+   "label": "Cognito",
+   "role": "node"
+  },
+  "aws_cognito_user_pool_client": {
+   "role": "fold"
+  },
+  "aws_cognito_identity_pool": {
+   "role": "fold"
+  },
+  "aws_secretsmanager_secret": {
+   "icon": "aws/AWSSecretsManager",
+   "layer": "identity",
+   "label": "Secrets Manager",
+   "role": "node"
+  },
+  "aws_secretsmanager_secret_version": {
+   "role": "fold"
+  },
+  "aws_ssm_parameter": {
+   "role": "fold"
+  },
+  "aws_kms_key": {
+   "icon": "aws/AWSKeyManagementService",
+   "layer": "identity",
+   "label": "KMS key",
+   "role": "node"
+  },
+  "aws_kms_alias": {
+   "role": "fold"
+  },
+  "aws_iam_role": {
+   "role": "fold"
+  },
+  "aws_iam_role_policy": {
+   "role": "fold"
+  },
+  "aws_iam_policy": {
+   "role": "fold"
+  },
+  "aws_iam_role_policy_attachment": {
+   "role": "fold"
+  },
+  "aws_iam_policy_document": {
+   "role": "fold"
+  },
+  "aws_iam_user": {
+   "role": "fold"
+  },
+  "aws_iam_user_policy": {
+   "role": "fold"
+  },
+  "aws_iam_instance_profile": {
+   "role": "fold"
+  },
+  "aws_iam_openid_connect_provider": {
+   "role": "fold"
+  },
+  "aws_ses_domain_identity": {
+   "icon": "aws/AmazonSimpleEmailService",
+   "layer": "integrations",
+   "label": "SES",
+   "role": "node"
+  },
+  "aws_sesv2_email_identity": {
+   "icon": "aws/AmazonSimpleEmailService",
+   "layer": "integrations",
+   "label": "SES",
+   "role": "node"
+  },
+  "aws_ses_receipt_rule": {
+   "role": "fold"
+  },
+  "aws_ses_receipt_rule_set": {
+   "role": "fold"
+  },
+  "aws_ses_active_receipt_rule_set": {
+   "role": "fold"
+  },
+  "aws_sesv2_email_identity_mail_from_attributes": {
+   "role": "fold"
+  },
+  "aws_sesv2_configuration_set": {
+   "role": "fold"
+  },
+  "aws_ses_domain_dkim": {
+   "role": "fold"
+  },
+  "aws_ses_domain_mail_from": {
+   "role": "fold"
+  },
+  "awscc_smsvoice_notify_configuration": {
+   "icon": "aws/AWSEndUserMessaging",
+   "layer": "integrations",
+   "label": "End User Messaging",
+   "role": "node"
+  },
+  "aws_pinpoint_app": {
+   "icon": "aws/AmazonPinpoint",
+   "layer": "integrations",
+   "label": "Pinpoint",
+   "role": "node"
+  },
+  "aws_connect_instance": {
+   "icon": "aws/AmazonConnect",
+   "layer": "integrations",
+   "label": "Amazon Connect",
+   "role": "node"
+  },
+  "aws_cloudwatch_log_group": {
+   "role": "fold"
+  },
+  "aws_cloudwatch_metric_alarm": {
+   "role": "fold"
+  },
+  "aws_cloudwatch_dashboard": {
+   "icon": "aws/AmazonCloudWatch",
+   "layer": "observability",
+   "label": "CloudWatch dashboard",
+   "role": "node"
+  },
+  "aws_budgets_budget": {
+   "icon": "aws/AWSBudgets",
+   "layer": "observability",
+   "label": "Budget",
+   "role": "node"
+  },
+  "aws_budgets_budget_action": {
+   "role": "fold"
+  },
+  "aws_cloudtrail": {
+   "icon": "aws/AWSCloudTrail",
+   "layer": "observability",
+   "label": "CloudTrail",
+   "role": "node"
+  },
+  "aws_xray_group": {
+   "icon": "aws/AWSXRay",
+   "layer": "observability",
+   "label": "X-Ray",
+   "role": "node"
+  },
+  "aws_vpc": {
+   "role": "group",
+   "icon": "aws/VirtualprivatecloudVPC",
+   "label": "VPC"
+  },
+  "aws_subnet": {
+   "role": "group",
+   "icon": "aws/Privatesubnet",
+   "label": "Subnet"
+  },
+  "aws_security_group": {
+   "role": "hide"
+  },
+  "aws_security_group_rule": {
+   "role": "hide"
+  },
+  "aws_vpc_security_group_ingress_rule": {
+   "role": "hide"
+  },
+  "aws_vpc_security_group_egress_rule": {
+   "role": "hide"
+  },
+  "aws_route_table": {
+   "role": "hide"
+  },
+  "aws_route_table_association": {
+   "role": "hide"
+  },
+  "aws_route": {
+   "role": "hide"
+  },
+  "aws_internet_gateway": {
+   "role": "hide"
+  },
+  "aws_nat_gateway": {
+   "role": "hide"
+  },
+  "aws_eip": {
+   "role": "hide"
+  },
+  "aws_vpc_endpoint": {
+   "role": "hide"
+  },
+  "aws_network_acl": {
+   "role": "hide"
+  },
+  "aws_default_security_group": {
+   "role": "hide"
+  },
+  "aws_caller_identity": {
+   "role": "hide"
+  },
+  "aws_region": {
+   "role": "hide"
+  },
+  "random_id": {
+   "role": "hide"
+  },
+  "random_password": {
+   "role": "hide"
+  },
+  "random_string": {
+   "role": "hide"
+  },
+  "null_resource": {
+   "role": "hide"
+  },
+  "terraform_data": {
+   "role": "hide"
+  },
+  "time_sleep": {
+   "role": "hide"
+  },
+  "local_file": {
+   "role": "hide"
+  },
+  "archive_file": {
+   "role": "hide"
+  },
+  "google_cloud_run_service": {
+   "icon": "gcp/cloud_run",
+   "layer": "api",
+   "label": "Cloud Run",
+   "role": "node"
+  },
+  "google_cloud_run_v2_service": {
+   "icon": "gcp/cloud_run",
+   "layer": "api",
+   "label": "Cloud Run",
+   "role": "node"
+  },
+  "google_cloud_run_v2_job": {
+   "icon": "gcp/cloud_run",
+   "layer": "async",
+   "label": "Cloud Run job",
+   "role": "node"
+  },
+  "google_cloudfunctions_function": {
+   "icon": "gcp/cloud_functions",
+   "layer": "api",
+   "label": "Cloud Function",
+   "role": "node"
+  },
+  "google_cloudfunctions2_function": {
+   "icon": "gcp/cloud_functions",
+   "layer": "api",
+   "label": "Cloud Function",
+   "role": "node"
+  },
+  "google_container_cluster": {
+   "icon": "gcp/google_kubernetes_engine",
+   "layer": "api",
+   "label": "GKE",
+   "role": "node"
+  },
+  "google_container_node_pool": {
+   "role": "fold"
+  },
+  "google_compute_instance": {
+   "icon": "gcp/compute_engine",
+   "layer": "api",
+   "label": "Compute Engine",
+   "role": "node"
+  },
+  "google_app_engine_application": {
+   "icon": "gcp/app_engine",
+   "layer": "api",
+   "label": "App Engine",
+   "role": "node"
+  },
+  "google_storage_bucket": {
+   "icon": "gcp/cloud_storage",
+   "layer": "data",
+   "label": "Cloud Storage",
+   "role": "node"
+  },
+  "google_storage_bucket_iam_member": {
+   "role": "fold"
+  },
+  "google_sql_database_instance": {
+   "icon": "gcp/cloud_sql",
+   "layer": "data",
+   "label": "Cloud SQL",
+   "role": "node"
+  },
+  "google_sql_database": {
+   "role": "fold"
+  },
+  "google_sql_user": {
+   "role": "fold"
+  },
+  "google_spanner_instance": {
+   "icon": "gcp/cloud_spanner",
+   "layer": "data",
+   "label": "Spanner",
+   "role": "node"
+  },
+  "google_firestore_database": {
+   "icon": "gcp/firestore",
+   "layer": "data",
+   "label": "Firestore",
+   "role": "node"
+  },
+  "google_bigtable_instance": {
+   "icon": "gcp/bigtable",
+   "layer": "data",
+   "label": "Bigtable",
+   "role": "node"
+  },
+  "google_redis_instance": {
+   "icon": "gcp/memorystore",
+   "layer": "data",
+   "label": "Memorystore",
+   "role": "node"
+  },
+  "google_pubsub_topic": {
+   "icon": "gcp/pubsub",
+   "layer": "messaging",
+   "label": "Pub/Sub topic",
+   "role": "node"
+  },
+  "google_pubsub_subscription": {
+   "role": "fold"
+  },
+  "google_cloud_tasks_queue": {
+   "icon": "gcp/cloud_tasks",
+   "layer": "messaging",
+   "label": "Cloud Tasks",
+   "role": "node"
+  },
+  "google_eventarc_trigger": {
+   "icon": "gcp/eventarc",
+   "layer": "messaging",
+   "label": "Eventarc",
+   "role": "node"
+  },
+  "google_cloud_scheduler_job": {
+   "icon": "gcp/cloud_scheduler",
+   "layer": "async",
+   "label": "Cloud Scheduler",
+   "role": "node"
+  },
+  "google_workflows_workflow": {
+   "icon": "gcp/workflows",
+   "layer": "async",
+   "label": "Workflows",
+   "role": "node"
+  },
+  "google_bigquery_dataset": {
+   "icon": "gcp/bigquery",
+   "layer": "analytics",
+   "label": "BigQuery",
+   "role": "node"
+  },
+  "google_bigquery_table": {
+   "role": "fold"
+  },
+  "google_dataflow_job": {
+   "icon": "gcp/dataflow",
+   "layer": "analytics",
+   "label": "Dataflow",
+   "role": "node"
+  },
+  "google_dataproc_cluster": {
+   "icon": "gcp/dataproc",
+   "layer": "analytics",
+   "label": "Dataproc",
+   "role": "node"
+  },
+  "google_composer_environment": {
+   "icon": "gcp/cloud_composer",
+   "layer": "analytics",
+   "label": "Composer",
+   "role": "node"
+  },
+  "google_vertex_ai_endpoint": {
+   "icon": "gcp/vertexai",
+   "layer": "ai",
+   "label": "Vertex AI",
+   "role": "node"
+  },
+  "google_compute_global_forwarding_rule": {
+   "icon": "gcp/cloud_load_balancing",
+   "layer": "edge",
+   "label": "Load balancer",
+   "role": "node"
+  },
+  "google_compute_url_map": {
+   "role": "fold"
+  },
+  "google_compute_backend_service": {
+   "role": "fold"
+  },
+  "google_compute_target_https_proxy": {
+   "role": "fold"
+  },
+  "google_compute_managed_ssl_certificate": {
+   "role": "fold"
+  },
+  "google_dns_managed_zone": {
+   "icon": "gcp/cloud_dns",
+   "layer": "edge",
+   "label": "Cloud DNS",
+   "role": "node"
+  },
+  "google_dns_record_set": {
+   "role": "fold"
+  },
+  "google_compute_security_policy": {
+   "icon": "gcp/cloud_armor",
+   "layer": "edge",
+   "label": "Cloud Armor",
+   "role": "node"
+  },
+  "google_api_gateway_gateway": {
+   "icon": "gcp/cloud_api_gateway",
+   "layer": "edge",
+   "label": "API Gateway",
+   "role": "node"
+  },
+  "google_secret_manager_secret": {
+   "icon": "gcp/secret_manager",
+   "layer": "identity",
+   "label": "Secret Manager",
+   "role": "node"
+  },
+  "google_secret_manager_secret_version": {
+   "role": "fold"
+  },
+  "google_kms_crypto_key": {
+   "icon": "gcp/key_management_service",
+   "layer": "identity",
+   "label": "Cloud KMS",
+   "role": "node"
+  },
+  "google_identity_platform_config": {
+   "icon": "gcp/identity_platform",
+   "layer": "identity",
+   "role": "node"
+  },
+  "google_artifact_registry_repository": {
+   "icon": "gcp/artifact_registry",
+   "layer": "delivery",
+   "label": "Artifact Registry",
+   "role": "node"
+  },
+  "google_cloudbuild_trigger": {
+   "icon": "gcp/cloud_build",
+   "layer": "delivery",
+   "label": "Cloud Build",
+   "role": "node"
+  },
+  "google_monitoring_alert_policy": {
+   "role": "fold"
+  },
+  "google_logging_project_sink": {
+   "role": "fold"
+  },
+  "google_compute_network": {
+   "role": "group",
+   "icon": "gcp/virtual_private_cloud",
+   "label": "VPC"
+  },
+  "google_compute_subnetwork": {
+   "role": "hide"
+  },
+  "google_compute_firewall": {
+   "role": "hide"
+  },
+  "google_project_iam_member": {
+   "role": "fold"
+  },
+  "google_project_iam_binding": {
+   "role": "fold"
+  },
+  "google_service_account": {
+   "role": "fold"
+  },
+  "google_service_account_iam_member": {
+   "role": "fold"
+  },
+  "google_cloud_run_service_iam_member": {
+   "role": "fold"
+  },
+  "google_cloud_run_v2_service_iam_member": {
+   "role": "fold"
+  },
+  "google_cloudfunctions2_function_iam_member": {
+   "role": "fold"
+  },
+  "google_pubsub_topic_iam_member": {
+   "role": "fold"
+  },
+  "google_project_service": {
+   "role": "hide"
+  },
+  "google_project": {
+   "role": "hide"
+  },
+  "google_client_config": {
+   "role": "hide"
+  },
+  "azurerm_linux_function_app": {
+   "icon": "azure/Function-Apps",
+   "layer": "api",
+   "label": "Function App",
+   "role": "node"
+  },
+  "azurerm_windows_function_app": {
+   "icon": "azure/Function-Apps",
+   "layer": "api",
+   "label": "Function App",
+   "role": "node"
+  },
+  "azurerm_function_app": {
+   "icon": "azure/Function-Apps",
+   "layer": "api",
+   "label": "Function App",
+   "role": "node"
+  },
+  "azurerm_linux_web_app": {
+   "icon": "azure/App-Services",
+   "layer": "api",
+   "label": "App Service",
+   "role": "node"
+  },
+  "azurerm_windows_web_app": {
+   "icon": "azure/App-Services",
+   "layer": "api",
+   "label": "App Service",
+   "role": "node"
+  },
+  "azurerm_app_service": {
+   "icon": "azure/App-Services",
+   "layer": "api",
+   "label": "App Service",
+   "role": "node"
+  },
+  "azurerm_service_plan": {
+   "role": "fold"
+  },
+  "azurerm_container_app": {
+   "icon": "azure/Worker-Container-App",
+   "layer": "api",
+   "label": "Container App",
+   "role": "node"
+  },
+  "azurerm_container_app_environment": {
+   "role": "fold"
+  },
+  "azurerm_container_group": {
+   "icon": "azure/Container-Instances",
+   "layer": "api",
+   "label": "Container Instances",
+   "role": "node"
+  },
+  "azurerm_kubernetes_cluster": {
+   "icon": "azure/Kubernetes-Services",
+   "layer": "api",
+   "label": "AKS",
+   "role": "node"
+  },
+  "azurerm_kubernetes_cluster_node_pool": {
+   "role": "fold"
+  },
+  "azurerm_linux_virtual_machine": {
+   "icon": "generic/server",
+   "layer": "api",
+   "label": "Virtual machine",
+   "role": "node"
+  },
+  "azurerm_windows_virtual_machine": {
+   "icon": "generic/server",
+   "layer": "api",
+   "label": "Virtual machine",
+   "role": "node"
+  },
+  "azurerm_static_web_app": {
+   "icon": "azure/Static-Apps",
+   "layer": "client",
+   "label": "Static Web App",
+   "role": "node"
+  },
+  "azurerm_storage_account": {
+   "icon": "azure/Storage-Accounts",
+   "layer": "data",
+   "label": "Storage account",
+   "role": "node"
+  },
+  "azurerm_storage_container": {
+   "role": "fold"
+  },
+  "azurerm_storage_queue": {
+   "icon": "azure/Storage-Accounts",
+   "layer": "messaging",
+   "label": "Storage queue",
+   "role": "node"
+  },
+  "azurerm_cosmosdb_account": {
+   "icon": "azure/Azure-Cosmos-DB",
+   "layer": "data",
+   "label": "Cosmos DB",
+   "role": "node"
+  },
+  "azurerm_cosmosdb_sql_database": {
+   "role": "fold"
+  },
+  "azurerm_cosmosdb_sql_container": {
+   "role": "fold"
+  },
+  "azurerm_mssql_server": {
+   "icon": "azure/SQL-Server",
+   "layer": "data",
+   "label": "SQL Server",
+   "role": "node"
+  },
+  "azurerm_mssql_database": {
+   "icon": "azure/SQL-Database",
+   "layer": "data",
+   "label": "SQL Database",
+   "role": "node"
+  },
+  "azurerm_postgresql_flexible_server": {
+   "icon": "azure/Azure-Database-PostgreSQL-Server",
+   "layer": "data",
+   "label": "PostgreSQL",
+   "role": "node"
+  },
+  "azurerm_mysql_flexible_server": {
+   "icon": "azure/Azure-Database-MySQL-Server",
+   "layer": "data",
+   "label": "MySQL",
+   "role": "node"
+  },
+  "azurerm_redis_cache": {
+   "icon": "azure/Cache-Redis",
+   "layer": "data",
+   "label": "Redis cache",
+   "role": "node"
+  },
+  "azurerm_search_service": {
+   "icon": "azure/Cognitive-Search",
+   "layer": "data",
+   "label": "AI Search",
+   "role": "node"
+  },
+  "azurerm_servicebus_namespace": {
+   "icon": "azure/Azure-Service-Bus",
+   "layer": "messaging",
+   "label": "Service Bus",
+   "role": "node"
+  },
+  "azurerm_servicebus_queue": {
+   "role": "fold"
+  },
+  "azurerm_servicebus_topic": {
+   "role": "fold"
+  },
+  "azurerm_servicebus_subscription": {
+   "role": "fold"
+  },
+  "azurerm_eventhub_namespace": {
+   "icon": "azure/Event-Hubs",
+   "layer": "messaging",
+   "label": "Event Hubs",
+   "role": "node"
+  },
+  "azurerm_eventhub": {
+   "role": "fold"
+  },
+  "azurerm_eventgrid_topic": {
+   "icon": "azure/Event-Grid-Topics",
+   "layer": "messaging",
+   "label": "Event Grid",
+   "role": "node"
+  },
+  "azurerm_eventgrid_event_subscription": {
+   "role": "fold"
+  },
+  "azurerm_eventgrid_system_topic": {
+   "icon": "azure/Event-Grid-Topics",
+   "layer": "messaging",
+   "label": "Event Grid",
+   "role": "node"
+  },
+  "azurerm_logic_app_workflow": {
+   "icon": "azure/Logic-Apps",
+   "layer": "async",
+   "label": "Logic App",
+   "role": "node"
+  },
+  "azurerm_synapse_workspace": {
+   "icon": "azure/Azure-Synapse-Analytics",
+   "layer": "analytics",
+   "label": "Synapse",
+   "role": "node"
+  },
+  "azurerm_databricks_workspace": {
+   "icon": "azure/Azure-Databricks",
+   "layer": "analytics",
+   "label": "Databricks",
+   "role": "node"
+  },
+  "azurerm_data_factory": {
+   "icon": "generic/analytics",
+   "layer": "analytics",
+   "label": "Data Factory",
+   "role": "node"
+  },
+  "azurerm_cognitive_account": {
+   "icon": "azure/Azure-OpenAI",
+   "layer": "ai",
+   "label": "Azure AI",
+   "role": "node"
+  },
+  "azurerm_cognitive_deployment": {
+   "role": "fold"
+  },
+  "azurerm_cdn_frontdoor_profile": {
+   "icon": "azure/Front-Door-and-CDN-Profiles",
+   "layer": "edge",
+   "label": "Front Door",
+   "role": "node"
+  },
+  "azurerm_frontdoor": {
+   "icon": "azure/Front-Door-and-CDN-Profiles",
+   "layer": "edge",
+   "label": "Front Door",
+   "role": "node"
+  },
+  "azurerm_cdn_profile": {
+   "icon": "azure/CDN-Profiles",
+   "layer": "edge",
+   "label": "CDN",
+   "role": "node"
+  },
+  "azurerm_api_management": {
+   "icon": "azure/API-Management-Services",
+   "layer": "edge",
+   "label": "API Management",
+   "role": "node"
+  },
+  "azurerm_application_gateway": {
+   "icon": "azure/Load-Balancers",
+   "layer": "edge",
+   "label": "Application Gateway",
+   "role": "node"
+  },
+  "azurerm_lb": {
+   "icon": "azure/Load-Balancers",
+   "layer": "edge",
+   "label": "Load balancer",
+   "role": "node"
+  },
+  "azurerm_dns_zone": {
+   "icon": "azure/DNS-Zones",
+   "layer": "edge",
+   "label": "DNS zone",
+   "role": "node"
+  },
+  "azurerm_dns_a_record": {
+   "role": "fold"
+  },
+  "azurerm_dns_cname_record": {
+   "role": "fold"
+  },
+  "azurerm_dns_txt_record": {
+   "role": "fold"
+  },
+  "azurerm_web_application_firewall_policy": {
+   "icon": "azure/Web-Application-Firewall-Policies(WAF)",
+   "layer": "edge",
+   "label": "WAF policy",
+   "role": "node"
+  },
+  "azurerm_key_vault": {
+   "icon": "azure/Key-Vaults",
+   "layer": "identity",
+   "label": "Key Vault",
+   "role": "node"
+  },
+  "azurerm_key_vault_secret": {
+   "role": "fold"
+  },
+  "azurerm_user_assigned_identity": {
+   "role": "fold"
+  },
+  "azurerm_role_assignment": {
+   "role": "fold"
+  },
+  "azurerm_application_insights": {
+   "icon": "azure/Application-Insights",
+   "layer": "observability",
+   "label": "Application Insights",
+   "role": "node"
+  },
+  "azurerm_log_analytics_workspace": {
+   "icon": "azure/Log-Analytics-Workspaces",
+   "layer": "observability",
+   "label": "Log Analytics",
+   "role": "node"
+  },
+  "azurerm_monitor_diagnostic_setting": {
+   "role": "fold"
+  },
+  "azurerm_container_registry": {
+   "icon": "azure/Container-Registries",
+   "layer": "delivery",
+   "label": "Container Registry",
+   "role": "node"
+  },
+  "azurerm_virtual_network": {
+   "role": "group",
+   "icon": "azure/Virtual-Networks",
+   "label": "VNet"
+  },
+  "azurerm_subnet": {
+   "role": "hide"
+  },
+  "azurerm_network_security_group": {
+   "role": "hide"
+  },
+  "azurerm_resource_group": {
+   "role": "hide"
+  },
+  "azurerm_public_ip": {
+   "role": "hide"
+  }
+ },
+ "cloudformation": {
+  "AWS::Lambda::Function": "aws_lambda_function",
+  "AWS::Serverless::Function": "aws_lambda_function",
+  "AWS::Serverless::Api": "aws_api_gateway_rest_api",
+  "AWS::Serverless::HttpApi": "aws_apigatewayv2_api",
+  "AWS::Serverless::SimpleTable": "aws_dynamodb_table",
+  "AWS::Serverless::StateMachine": "aws_sfn_state_machine",
+  "AWS::S3::Bucket": "aws_s3_bucket",
+  "AWS::DynamoDB::Table": "aws_dynamodb_table",
+  "AWS::SQS::Queue": "aws_sqs_queue",
+  "AWS::SNS::Topic": "aws_sns_topic",
+  "AWS::Events::EventBus": "aws_cloudwatch_event_bus",
+  "AWS::Events::Rule": "aws_cloudwatch_event_rule",
+  "AWS::ApiGateway::RestApi": "aws_api_gateway_rest_api",
+  "AWS::ApiGatewayV2::Api": "aws_apigatewayv2_api",
+  "AWS::CloudFront::Distribution": "aws_cloudfront_distribution",
+  "AWS::Route53::HostedZone": "aws_route53_zone",
+  "AWS::Route53::RecordSet": "aws_route53_record",
+  "AWS::RDS::DBInstance": "aws_db_instance",
+  "AWS::RDS::DBCluster": "aws_rds_cluster",
+  "AWS::ElastiCache::ReplicationGroup": "aws_elasticache_replication_group",
+  "AWS::ECS::Service": "aws_ecs_service",
+  "AWS::ECS::Cluster": "aws_ecs_cluster",
+  "AWS::ECS::TaskDefinition": "aws_ecs_task_definition",
+  "AWS::EKS::Cluster": "aws_eks_cluster",
+  "AWS::EC2::Instance": "aws_instance",
+  "AWS::StepFunctions::StateMachine": "aws_sfn_state_machine",
+  "AWS::Kinesis::Stream": "aws_kinesis_stream",
+  "AWS::KinesisFirehose::DeliveryStream": "aws_kinesis_firehose_delivery_stream",
+  "AWS::Cognito::UserPool": "aws_cognito_user_pool",
+  "AWS::SecretsManager::Secret": "aws_secretsmanager_secret",
+  "AWS::KMS::Key": "aws_kms_key",
+  "AWS::IAM::Role": "aws_iam_role",
+  "AWS::IAM::Policy": "aws_iam_policy",
+  "AWS::Logs::LogGroup": "aws_cloudwatch_log_group",
+  "AWS::WAFv2::WebACL": "aws_wafv2_web_acl",
+  "AWS::ElasticLoadBalancingV2::LoadBalancer": "aws_lb",
+  "AWS::OpenSearchService::Domain": "aws_opensearch_domain",
+  "AWS::Redshift::Cluster": "aws_redshift_cluster",
+  "AWS::Glue::Job": "aws_glue_job",
+  "AWS::Athena::WorkGroup": "aws_athena_workgroup",
+  "AWS::SES::EmailIdentity": "aws_sesv2_email_identity",
+  "AWS::AppSync::GraphQLApi": "aws_appsync_graphql_api",
+  "AWS::Scheduler::Schedule": "aws_scheduler_schedule",
+  "AWS::EC2::VPC": "aws_vpc",
+  "AWS::EC2::Subnet": "aws_subnet",
+  "AWS::EC2::SecurityGroup": "aws_security_group"
+ },
+ "kubernetes": {
+  "Deployment": {
+   "icon": "generic/container",
+   "layer": "api",
+   "label": "Deployment",
+   "role": "node"
+  },
+  "StatefulSet": {
+   "icon": "generic/container",
+   "layer": "data",
+   "label": "StatefulSet",
+   "role": "node"
+  },
+  "DaemonSet": {
+   "icon": "generic/container",
+   "layer": "observability",
+   "label": "DaemonSet",
+   "role": "node"
+  },
+  "CronJob": {
+   "icon": "generic/scheduler",
+   "layer": "async",
+   "label": "CronJob",
+   "role": "node"
+  },
+  "Job": {
+   "icon": "generic/worker",
+   "layer": "async",
+   "label": "Job",
+   "role": "node"
+  },
+  "Service": {
+   "role": "fold"
+  },
+  "Ingress": {
+   "icon": "generic/gateway",
+   "layer": "edge",
+   "label": "Ingress",
+   "role": "node"
+  },
+  "ConfigMap": {
+   "role": "fold"
+  },
+  "Secret": {
+   "role": "fold"
+  },
+  "PersistentVolumeClaim": {
+   "role": "fold"
+  },
+  "HorizontalPodAutoscaler": {
+   "role": "fold"
+  },
+  "ServiceAccount": {
+   "role": "fold"
+  },
+  "Role": {
+   "role": "fold"
+  },
+  "RoleBinding": {
+   "role": "fold"
+  },
+  "ClusterRole": {
+   "role": "fold"
+  },
+  "ClusterRoleBinding": {
+   "role": "fold"
+  },
+  "NetworkPolicy": {
+   "role": "hide"
+  },
+  "Namespace": {
+   "role": "group",
+   "label": "Namespace"
+  }
+ },
+ "packages": {
+  "neo4j": {
+   "icon": "brand/neo4j",
+   "layer": "data",
+   "label": "Neo4j",
+   "role": "node"
+  },
+  "neo4rs": {
+   "icon": "brand/neo4j",
+   "layer": "data",
+   "label": "Neo4j",
+   "role": "node"
+  },
+  "py2neo": {
+   "icon": "brand/neo4j",
+   "layer": "data",
+   "label": "Neo4j",
+   "role": "node"
+  },
+  "pg": {
+   "icon": "brand/postgresql",
+   "layer": "data",
+   "label": "PostgreSQL",
+   "role": "node"
+  },
+  "psycopg": {
+   "icon": "brand/postgresql",
+   "layer": "data",
+   "label": "PostgreSQL",
+   "role": "node"
+  },
+  "tokio-postgres": {
+   "icon": "brand/postgresql",
+   "layer": "data",
+   "label": "PostgreSQL",
+   "role": "node"
+  },
+  "asyncpg": {
+   "icon": "brand/postgresql",
+   "layer": "data",
+   "label": "PostgreSQL",
+   "role": "node"
+  },
+  "pgx": {
+   "icon": "brand/postgresql",
+   "layer": "data",
+   "label": "PostgreSQL",
+   "role": "node"
+  },
+  "mysql": {
+   "icon": "brand/mysql",
+   "layer": "data",
+   "label": "MySQL",
+   "role": "node"
+  },
+  "mongodb": {
+   "icon": "brand/mongodb",
+   "layer": "data",
+   "label": "MongoDB",
+   "role": "node"
+  },
+  "mongoose": {
+   "icon": "brand/mongodb",
+   "layer": "data",
+   "label": "MongoDB",
+   "role": "node"
+  },
+  "pymongo": {
+   "icon": "brand/mongodb",
+   "layer": "data",
+   "label": "MongoDB",
+   "role": "node"
+  },
+  "redis": {
+   "icon": "brand/redis",
+   "layer": "data",
+   "label": "Redis",
+   "role": "node"
+  },
+  "ioredis": {
+   "icon": "brand/redis",
+   "layer": "data",
+   "label": "Redis",
+   "role": "node"
+  },
+  "elasticsearch": {
+   "icon": "brand/elasticsearch",
+   "layer": "data",
+   "label": "Elasticsearch",
+   "role": "node"
+  },
+  "@opensearch-project/opensearch": {
+   "icon": "brand/opensearch",
+   "layer": "data",
+   "label": "OpenSearch",
+   "role": "node"
+  },
+  "@supabase/supabase-js": {
+   "icon": "brand/supabase",
+   "layer": "data",
+   "label": "Supabase",
+   "role": "node"
+  },
+  "firebase": {
+   "icon": "brand/firebase",
+   "layer": "data",
+   "label": "Firebase",
+   "role": "node"
+  },
+  "firebase-admin": {
+   "icon": "brand/firebase",
+   "layer": "data",
+   "label": "Firebase",
+   "role": "node"
+  },
+  "prisma": {
+   "icon": "brand/prisma",
+   "layer": "data",
+   "label": "Prisma",
+   "role": "node"
+  },
+  "@prisma/client": {
+   "icon": "brand/prisma",
+   "layer": "data",
+   "label": "Prisma",
+   "role": "node"
+  },
+  "kafkajs": {
+   "icon": "brand/apachekafka",
+   "layer": "messaging",
+   "label": "Kafka",
+   "role": "node"
+  },
+  "rdkafka": {
+   "icon": "brand/apachekafka",
+   "layer": "messaging",
+   "label": "Kafka",
+   "role": "node"
+  },
+  "confluent-kafka": {
+   "icon": "brand/apachekafka",
+   "layer": "messaging",
+   "label": "Kafka",
+   "role": "node"
+  },
+  "amqplib": {
+   "icon": "brand/rabbitmq",
+   "layer": "messaging",
+   "label": "RabbitMQ",
+   "role": "node"
+  },
+  "lapin": {
+   "icon": "brand/rabbitmq",
+   "layer": "messaging",
+   "label": "RabbitMQ",
+   "role": "node"
+  },
+  "pika": {
+   "icon": "brand/rabbitmq",
+   "layer": "messaging",
+   "label": "RabbitMQ",
+   "role": "node"
+  },
+  "celery": {
+   "icon": "brand/celery",
+   "layer": "async",
+   "label": "Celery",
+   "role": "node"
+  },
+  "bullmq": {
+   "icon": "generic/queue",
+   "layer": "messaging",
+   "label": "BullMQ",
+   "role": "node"
+  },
+  "@temporalio/client": {
+   "icon": "brand/temporal",
+   "layer": "async",
+   "label": "Temporal",
+   "role": "node"
+  },
+  "stripe": {
+   "icon": "brand/stripe",
+   "layer": "integrations",
+   "label": "Stripe",
+   "role": "node"
+  },
+  "twilio": {
+   "icon": "generic/sms",
+   "layer": "integrations",
+   "label": "Twilio",
+   "role": "node"
+  },
+  "@sendgrid/mail": {
+   "icon": "generic/email",
+   "layer": "integrations",
+   "label": "SendGrid",
+   "role": "node"
+  },
+  "resend": {
+   "icon": "brand/resend",
+   "layer": "integrations",
+   "label": "Resend",
+   "role": "node"
+  },
+  "postmark": {
+   "icon": "generic/email",
+   "layer": "integrations",
+   "label": "Postmark",
+   "role": "node"
+  },
+  "@slack/web-api": {
+   "icon": "generic/external-api",
+   "layer": "integrations",
+   "label": "Slack",
+   "role": "node"
+  },
+  "@anthropic-ai/sdk": {
+   "icon": "brand/anthropic",
+   "layer": "ai",
+   "label": "Anthropic API",
+   "role": "node"
+  },
+  "anthropic": {
+   "icon": "brand/anthropic",
+   "layer": "ai",
+   "label": "Anthropic API",
+   "role": "node"
+  },
+  "openai": {
+   "icon": "generic/ml-model",
+   "layer": "ai",
+   "label": "OpenAI API",
+   "role": "node"
+  },
+  "async-openai": {
+   "icon": "generic/ml-model",
+   "layer": "ai",
+   "label": "OpenAI API",
+   "role": "node"
+  },
+  "@google/generative-ai": {
+   "icon": "brand/googlegemini",
+   "layer": "ai",
+   "label": "Gemini API",
+   "role": "node"
+  },
+  "ollama": {
+   "icon": "brand/ollama",
+   "layer": "ai",
+   "label": "Ollama",
+   "role": "node"
+  },
+  "langchain": {
+   "icon": "brand/langchain",
+   "layer": "ai",
+   "label": "LangChain",
+   "role": "node"
+  },
+  "@auth0/auth0-react": {
+   "icon": "brand/auth0",
+   "layer": "identity",
+   "label": "Auth0",
+   "role": "node"
+  },
+  "auth0": {
+   "icon": "brand/auth0",
+   "layer": "identity",
+   "label": "Auth0",
+   "role": "node"
+  },
+  "@clerk/nextjs": {
+   "icon": "brand/clerk",
+   "layer": "identity",
+   "label": "Clerk",
+   "role": "node"
+  },
+  "@okta/okta-auth-js": {
+   "icon": "brand/okta",
+   "layer": "identity",
+   "label": "Okta",
+   "role": "node"
+  },
+  "@sentry/node": {
+   "icon": "brand/sentry",
+   "layer": "observability",
+   "label": "Sentry",
+   "role": "node"
+  },
+  "@sentry/react": {
+   "icon": "brand/sentry",
+   "layer": "observability",
+   "label": "Sentry",
+   "role": "node"
+  },
+  "sentry": {
+   "icon": "brand/sentry",
+   "layer": "observability",
+   "label": "Sentry",
+   "role": "node"
+  },
+  "sentry-sdk": {
+   "icon": "brand/sentry",
+   "layer": "observability",
+   "label": "Sentry",
+   "role": "node"
+  },
+  "dd-trace": {
+   "icon": "brand/datadog",
+   "layer": "observability",
+   "label": "Datadog",
+   "role": "node"
+  },
+  "datadog": {
+   "icon": "brand/datadog",
+   "layer": "observability",
+   "label": "Datadog",
+   "role": "node"
+  },
+  "posthog-js": {
+   "icon": "brand/posthog",
+   "layer": "analytics",
+   "label": "PostHog",
+   "role": "node"
+  },
+  "posthog": {
+   "icon": "brand/posthog",
+   "layer": "analytics",
+   "label": "PostHog",
+   "role": "node"
+  },
+  "mixpanel": {
+   "icon": "brand/mixpanel",
+   "layer": "analytics",
+   "label": "Mixpanel",
+   "role": "node"
+  },
+  "mixpanel-browser": {
+   "icon": "brand/mixpanel",
+   "layer": "analytics",
+   "label": "Mixpanel",
+   "role": "node"
+  },
+  "@segment/analytics-next": {
+   "icon": "generic/analytics",
+   "layer": "analytics",
+   "label": "Segment",
+   "role": "node"
+  },
+  "react-ga4": {
+   "icon": "brand/googleanalytics",
+   "layer": "analytics",
+   "label": "Google Analytics",
+   "role": "node"
+  },
+  "algoliasearch": {
+   "icon": "brand/algolia",
+   "layer": "data",
+   "label": "Algolia",
+   "role": "node"
+  },
+  "meilisearch": {
+   "icon": "brand/meilisearch",
+   "layer": "data",
+   "label": "Meilisearch",
+   "role": "node"
+  },
+  "@pinecone-database/pinecone": {
+   "icon": "generic/database",
+   "layer": "data",
+   "label": "Pinecone",
+   "role": "node"
+  },
+  "qdrant-client": {
+   "icon": "brand/qdrant",
+   "layer": "data",
+   "label": "Qdrant",
+   "role": "node"
+  },
+  "@mapbox/mapbox-gl": {
+   "icon": "brand/mapbox",
+   "layer": "integrations",
+   "label": "Mapbox",
+   "role": "node"
+  },
+  "mapbox-gl": {
+   "icon": "brand/mapbox",
+   "layer": "integrations",
+   "label": "Mapbox",
+   "role": "node"
+  },
+  "cloudinary": {
+   "icon": "brand/cloudinary",
+   "layer": "integrations",
+   "label": "Cloudinary",
+   "role": "node"
+  },
+  "aws-sdk-s3": {
+   "icon": "aws/AmazonSimpleStorageService",
+   "layer": "data",
+   "label": "S3",
+   "role": "node"
+  },
+  "@aws-sdk/client-s3": {
+   "icon": "aws/AmazonSimpleStorageService",
+   "layer": "data",
+   "label": "S3",
+   "role": "node"
+  },
+  "aws-sdk-dynamodb": {
+   "icon": "aws/AmazonDynamoDB",
+   "layer": "data",
+   "label": "DynamoDB",
+   "role": "node"
+  },
+  "@aws-sdk/client-dynamodb": {
+   "icon": "aws/AmazonDynamoDB",
+   "layer": "data",
+   "label": "DynamoDB",
+   "role": "node"
+  },
+  "aws-sdk-sqs": {
+   "icon": "aws/AmazonSimpleQueueService",
+   "layer": "messaging",
+   "label": "SQS",
+   "role": "node"
+  },
+  "@aws-sdk/client-sqs": {
+   "icon": "aws/AmazonSimpleQueueService",
+   "layer": "messaging",
+   "label": "SQS",
+   "role": "node"
+  },
+  "aws-sdk-sns": {
+   "icon": "aws/AmazonSimpleNotificationService",
+   "layer": "messaging",
+   "label": "SNS",
+   "role": "node"
+  },
+  "@aws-sdk/client-sns": {
+   "icon": "aws/AmazonSimpleNotificationService",
+   "layer": "messaging",
+   "label": "SNS",
+   "role": "node"
+  },
+  "aws-sdk-eventbridge": {
+   "icon": "aws/AmazonEventBridge",
+   "layer": "messaging",
+   "label": "EventBridge",
+   "role": "node"
+  },
+  "@aws-sdk/client-eventbridge": {
+   "icon": "aws/AmazonEventBridge",
+   "layer": "messaging",
+   "label": "EventBridge",
+   "role": "node"
+  },
+  "aws-sdk-lambda": {
+   "icon": "aws/AWSLambda",
+   "layer": "api",
+   "label": "Lambda",
+   "role": "node"
+  },
+  "@aws-sdk/client-lambda": {
+   "icon": "aws/AWSLambda",
+   "layer": "api",
+   "label": "Lambda",
+   "role": "node"
+  },
+  "aws-sdk-bedrockruntime": {
+   "icon": "aws/AmazonBedrock",
+   "layer": "ai",
+   "label": "Bedrock",
+   "role": "node"
+  },
+  "@aws-sdk/client-bedrock-runtime": {
+   "icon": "aws/AmazonBedrock",
+   "layer": "ai",
+   "label": "Bedrock",
+   "role": "node"
+  },
+  "aws-sdk-sesv2": {
+   "icon": "aws/AmazonSimpleEmailService",
+   "layer": "integrations",
+   "label": "SES",
+   "role": "node"
+  },
+  "@aws-sdk/client-sesv2": {
+   "icon": "aws/AmazonSimpleEmailService",
+   "layer": "integrations",
+   "label": "SES",
+   "role": "node"
+  },
+  "@aws-sdk/client-ses": {
+   "icon": "aws/AmazonSimpleEmailService",
+   "layer": "integrations",
+   "label": "SES",
+   "role": "node"
+  },
+  "aws-sdk-pinpointsmsvoicev2": {
+   "icon": "aws/AWSEndUserMessaging",
+   "layer": "integrations",
+   "label": "End User Messaging SMS",
+   "role": "node"
+  },
+  "@aws-sdk/client-pinpoint-sms-voice-v2": {
+   "icon": "aws/AWSEndUserMessaging",
+   "layer": "integrations",
+   "label": "End User Messaging SMS",
+   "role": "node"
+  },
+  "aws-sdk-secretsmanager": {
+   "icon": "aws/AWSSecretsManager",
+   "layer": "identity",
+   "label": "Secrets Manager",
+   "role": "node"
+  },
+  "@aws-sdk/client-secrets-manager": {
+   "icon": "aws/AWSSecretsManager",
+   "layer": "identity",
+   "label": "Secrets Manager",
+   "role": "node"
+  },
+  "aws-sdk-cognitoidentityprovider": {
+   "icon": "aws/AmazonCognito",
+   "layer": "identity",
+   "label": "Cognito",
+   "role": "node"
+  },
+  "@aws-sdk/client-cognito-identity-provider": {
+   "icon": "aws/AmazonCognito",
+   "layer": "identity",
+   "label": "Cognito",
+   "role": "node"
+  },
+  "aws-sdk-kinesis": {
+   "icon": "aws/AmazonKinesisDataStreams",
+   "layer": "messaging",
+   "label": "Kinesis",
+   "role": "node"
+  },
+  "@aws-sdk/client-kinesis": {
+   "icon": "aws/AmazonKinesisDataStreams",
+   "layer": "messaging",
+   "label": "Kinesis",
+   "role": "node"
+  },
+  "@google-cloud/storage": {
+   "icon": "gcp/cloud_storage",
+   "layer": "data",
+   "label": "Cloud Storage",
+   "role": "node"
+  },
+  "google-cloud-storage": {
+   "icon": "gcp/cloud_storage",
+   "layer": "data",
+   "label": "Cloud Storage",
+   "role": "node"
+  },
+  "@google-cloud/pubsub": {
+   "icon": "gcp/pubsub",
+   "layer": "messaging",
+   "label": "Pub/Sub",
+   "role": "node"
+  },
+  "google-cloud-pubsub": {
+   "icon": "gcp/pubsub",
+   "layer": "messaging",
+   "label": "Pub/Sub",
+   "role": "node"
+  },
+  "@google-cloud/bigquery": {
+   "icon": "gcp/bigquery",
+   "layer": "analytics",
+   "label": "BigQuery",
+   "role": "node"
+  },
+  "google-cloud-bigquery": {
+   "icon": "gcp/bigquery",
+   "layer": "analytics",
+   "label": "BigQuery",
+   "role": "node"
+  },
+  "@google-cloud/firestore": {
+   "icon": "gcp/firestore",
+   "layer": "data",
+   "label": "Firestore",
+   "role": "node"
+  },
+  "@azure/storage-blob": {
+   "icon": "azure/Storage-Accounts",
+   "layer": "data",
+   "label": "Blob Storage",
+   "role": "node"
+  },
+  "azure-storage-blob": {
+   "icon": "azure/Storage-Accounts",
+   "layer": "data",
+   "label": "Blob Storage",
+   "role": "node"
+  },
+  "@azure/service-bus": {
+   "icon": "azure/Azure-Service-Bus",
+   "layer": "messaging",
+   "label": "Service Bus",
+   "role": "node"
+  },
+  "azure-servicebus": {
+   "icon": "azure/Azure-Service-Bus",
+   "layer": "messaging",
+   "label": "Service Bus",
+   "role": "node"
+  },
+  "@azure/cosmos": {
+   "icon": "azure/Azure-Cosmos-DB",
+   "layer": "data",
+   "label": "Cosmos DB",
+   "role": "node"
+  },
+  "azure-cosmos": {
+   "icon": "azure/Azure-Cosmos-DB",
+   "layer": "data",
+   "label": "Cosmos DB",
+   "role": "node"
+  },
+  "@azure/openai": {
+   "icon": "azure/Azure-OpenAI",
+   "layer": "ai",
+   "label": "Azure OpenAI",
+   "role": "node"
+  }
+ },
+ "images": {
+  "postgres": {
+   "icon": "brand/postgresql",
+   "layer": "data",
+   "label": "PostgreSQL",
+   "role": "node"
+  },
+  "postgis": {
+   "icon": "brand/postgresql",
+   "layer": "data",
+   "label": "PostGIS",
+   "role": "node"
+  },
+  "mysql": {
+   "icon": "brand/mysql",
+   "layer": "data",
+   "label": "MySQL",
+   "role": "node"
+  },
+  "mariadb": {
+   "icon": "brand/mariadb",
+   "layer": "data",
+   "label": "MariaDB",
+   "role": "node"
+  },
+  "mongo": {
+   "icon": "brand/mongodb",
+   "layer": "data",
+   "label": "MongoDB",
+   "role": "node"
+  },
+  "redis": {
+   "icon": "brand/redis",
+   "layer": "data",
+   "label": "Redis",
+   "role": "node"
+  },
+  "valkey": {
+   "icon": "generic/cache",
+   "layer": "data",
+   "label": "Valkey",
+   "role": "node"
+  },
+  "neo4j": {
+   "icon": "brand/neo4j",
+   "layer": "data",
+   "label": "Neo4j",
+   "role": "node"
+  },
+  "elasticsearch": {
+   "icon": "brand/elasticsearch",
+   "layer": "data",
+   "label": "Elasticsearch",
+   "role": "node"
+  },
+  "opensearch": {
+   "icon": "brand/opensearch",
+   "layer": "data",
+   "label": "OpenSearch",
+   "role": "node"
+  },
+  "clickhouse": {
+   "icon": "brand/clickhouse",
+   "layer": "analytics",
+   "label": "ClickHouse",
+   "role": "node"
+  },
+  "minio": {
+   "icon": "brand/minio",
+   "layer": "data",
+   "label": "MinIO",
+   "role": "node"
+  },
+  "localstack": {
+   "icon": "generic/service",
+   "layer": "delivery",
+   "label": "LocalStack",
+   "role": "node"
+  },
+  "rabbitmq": {
+   "icon": "brand/rabbitmq",
+   "layer": "messaging",
+   "label": "RabbitMQ",
+   "role": "node"
+  },
+  "kafka": {
+   "icon": "brand/apachekafka",
+   "layer": "messaging",
+   "label": "Kafka",
+   "role": "node"
+  },
+  "redpanda": {
+   "icon": "brand/apachekafka",
+   "layer": "messaging",
+   "label": "Redpanda",
+   "role": "node"
+  },
+  "nats": {
+   "icon": "generic/queue",
+   "layer": "messaging",
+   "label": "NATS",
+   "role": "node"
+  },
+  "nginx": {
+   "icon": "brand/nginx",
+   "layer": "edge",
+   "label": "nginx",
+   "role": "node"
+  },
+  "traefik": {
+   "icon": "brand/traefikproxy",
+   "layer": "edge",
+   "label": "Traefik",
+   "role": "node"
+  },
+  "caddy": {
+   "icon": "brand/caddy",
+   "layer": "edge",
+   "label": "Caddy",
+   "role": "node"
+  },
+  "envoy": {
+   "icon": "brand/envoyproxy",
+   "layer": "edge",
+   "label": "Envoy",
+   "role": "node"
+  },
+  "grafana": {
+   "icon": "brand/grafana",
+   "layer": "observability",
+   "label": "Grafana",
+   "role": "node"
+  },
+  "prometheus": {
+   "icon": "brand/prometheus",
+   "layer": "observability",
+   "label": "Prometheus",
+   "role": "node"
+  },
+  "jaeger": {
+   "icon": "generic/monitoring",
+   "layer": "observability",
+   "label": "Jaeger",
+   "role": "node"
+  },
+  "otel": {
+   "icon": "brand/opentelemetry",
+   "layer": "observability",
+   "label": "OpenTelemetry Collector",
+   "role": "node"
+  },
+  "keycloak": {
+   "icon": "brand/keycloak",
+   "layer": "identity",
+   "label": "Keycloak",
+   "role": "node"
+  },
+  "vault": {
+   "icon": "brand/vault",
+   "layer": "identity",
+   "label": "Vault",
+   "role": "node"
+  },
+  "temporal": {
+   "icon": "brand/temporal",
+   "layer": "async",
+   "label": "Temporal",
+   "role": "node"
+  },
+  "airflow": {
+   "icon": "brand/apacheairflow",
+   "layer": "analytics",
+   "label": "Airflow",
+   "role": "node"
+  },
+  "metabase": {
+   "icon": "brand/metabase",
+   "layer": "analytics",
+   "label": "Metabase",
+   "role": "node"
+  },
+  "meilisearch": {
+   "icon": "brand/meilisearch",
+   "layer": "data",
+   "label": "Meilisearch",
+   "role": "node"
+  },
+  "qdrant": {
+   "icon": "brand/qdrant",
+   "layer": "data",
+   "label": "Qdrant",
+   "role": "node"
+  },
+  "ollama": {
+   "icon": "brand/ollama",
+   "layer": "ai",
+   "label": "Ollama",
+   "role": "node"
+  }
+ }
+}

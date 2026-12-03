@@ -1,0 +1,112 @@
+{
+  "layers": [
+    {
+      "id": "client",
+      "label": "UI",
+      "color": "#2563eb",
+      "description": "What people see and touch: web apps, mobile apps, static sites and the hosting that serves them"
+    },
+    {
+      "id": "edge",
+      "label": "Edge and routing",
+      "color": "#7c3aed",
+      "description": "DNS, CDNs, firewalls, load balancers and API gateways that sit in front of the services"
+    },
+    {
+      "id": "api",
+      "label": "API and services",
+      "color": "#ea580c",
+      "description": "Services that answer requests while the caller waits"
+    },
+    {
+      "id": "messaging",
+      "label": "Messaging and events",
+      "color": "#db2777",
+      "description": "Queues, topics, event buses and streams that carry work between services"
+    },
+    {
+      "id": "async",
+      "label": "Async processing",
+      "color": "#d97706",
+      "description": "Workers, jobs, schedulers and workflows that run outside a request"
+    },
+    {
+      "id": "data",
+      "label": "Data",
+      "color": "#059669",
+      "description": "Databases, caches, object storage and search indexes that hold state"
+    },
+    {
+      "id": "analytics",
+      "label": "Analytics",
+      "color": "#0891b2",
+      "description": "Warehouses, pipelines, event archives and product analytics used to understand the system and its users"
+    },
+    {
+      "id": "ai",
+      "label": "AI and models",
+      "color": "#c026d3",
+      "description": "Model providers and ML endpoints"
+    },
+    {
+      "id": "identity",
+      "label": "Identity and secrets",
+      "color": "#a16207",
+      "description": "Sign-in, user directories, keys and secrets"
+    },
+    {
+      "id": "integrations",
+      "label": "Integrations",
+      "color": "#4f46e5",
+      "description": "Email, SMS, payments and other third-party services"
+    },
+    {
+      "id": "observability",
+      "label": "Observability and cost",
+      "color": "#64748b",
+      "description": "Logs, metrics, tracing, alerting and budgets"
+    },
+    {
+      "id": "delivery",
+      "label": "Build and delivery",
+      "color": "#475569",
+      "description": "Registries, pipelines and the tooling that ships the system"
+    }
+  ],
+  "domainColors": [
+    "#2563eb",
+    "#059669",
+    "#db2777",
+    "#d97706",
+    "#7c3aed",
+    "#0891b2",
+    "#dc2626",
+    "#65a30d",
+    "#c026d3",
+    "#0d9488",
+    "#ea580c",
+    "#4f46e5",
+    "#be123c",
+    "#0284c7",
+    "#a16207",
+    "#16a34a"
+  ],
+  "fallbackIconByLayer": {
+    "client": "generic/browser",
+    "edge": "generic/gateway",
+    "api": "generic/service",
+    "async": "generic/worker",
+    "messaging": "generic/queue",
+    "data": "generic/database",
+    "analytics": "generic/analytics",
+    "ai": "generic/ml-model",
+    "identity": "generic/auth",
+    "integrations": "generic/external-api",
+    "observability": "generic/monitoring",
+    "delivery": "generic/service"
+  },
+  "componentIconByLayer": {
+    "client": "generic/ui-page",
+    "async": "generic/handler"
+  }
+}

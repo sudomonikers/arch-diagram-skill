@@ -1,0 +1,12 @@
+{
+  "name": "arch-diagram-skill",
+  "owner": { "name": "sudomonikers" },
+  "metadata": { "description": "Interactive architecture diagrams generated from a repo's infrastructure and code" },
+  "plugins": [
+    {
+      "name": "arch-diagram",
+      "source": "./plugins/arch-diagram",
+      "description": "Reads a repo's infrastructure-as-code and source, then builds an interactive architecture diagram with official cloud icons, technical and domain views, and step-by-step feature flows."
+    }
+  ]
+}

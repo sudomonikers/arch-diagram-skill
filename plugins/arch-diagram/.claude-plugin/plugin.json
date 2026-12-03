@@ -1,0 +1,5 @@
+{
+  "name": "arch-diagram",
+  "version": "0.1.0",
+  "description": "Interactive architecture diagrams from a repo: official AWS, Google Cloud and Azure icons, technical layers and business domains, and feature flows traced through the code."
+}
