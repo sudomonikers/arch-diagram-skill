@@ -6,7 +6,7 @@ Ask Claude to "make an architecture diagram of this repo." It reads your infrast
 
 [![Demo: touring a generated architecture diagram](docs/demo.gif)](docs/demo.mp4)
 
-<sub>The diagram Claude generated for [Atlas of Us](https://github.com/sudomonikers/atlas_of_us/tree/main/architecture-diagram): 29 services, 101 connections, 46 traced features. Click the GIF for the full-resolution video.</sub>
+<sub>The diagram Claude generated for [Atlas of Us](https://github.com/sudomonikers/atlas_of_us/tree/main/architecture-diagram): 29 services, 101 connections, 46 traced features. Click the GIF for the full 2560×1600 video.</sub>
 
 ## What you get
 
